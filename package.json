@@ -1,0 +1,15 @@
+{
+  "name": "shift-scheduler",
+  "version": "1.0.0",
+  "description": "Constraint-Based Staff Scheduling API — offline SQLite + Express",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "npx nodemon server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.4.3",
+    "express": "^4.18.2",
+    "uuid": "^9.0.0"
+  }
+}
